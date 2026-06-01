@@ -1,0 +1,13 @@
+-- it-drugs config notes
+--
+-- creally_gangs does not replace Config.ProcessingTables or plant configs.
+-- Keep your it-drugs tables/plants configured in it-drugs.
+--
+-- For gang traphouse processing:
+-- 1. Place processing tables physically inside/near the gang traphouse.
+-- 2. Set creally_gangs Config.Traphouses.houses.kts_traphouse.center to the traphouse center.
+-- 3. Set Config.ITDrugs.requireTraphouseForProcessing = true.
+--
+-- Optional:
+-- Set it-drugs growth/selling zones to match gang turfs if you want.
+-- The gang resource can add Respect when you call RegisterITDrugsAction after harvest/sell/process.

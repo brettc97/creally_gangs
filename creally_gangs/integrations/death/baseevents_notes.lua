@@ -1,0 +1,10 @@
+-- baseevents bridge
+--
+-- creally_gangs v0.6.0 automatically listens for:
+-- AddEventHandler('baseevents:onPlayerKilled', function(killerId, data) ... end)
+--
+-- If your death system does NOT use baseevents, call this server-side:
+-- TriggerEvent('creally_gangs:server:registerKillDeath', killerSrc, victimSrc, nil, 'qbx_medical')
+--
+-- Or call the export:
+-- exports['creally_gangs']:RegisterKillDeath(killerSrc, victimSrc)

@@ -1,0 +1,10 @@
+-- OX_DOORLOCK NOTE
+-- The resource exposes this:
+-- exports['creally_gangs']:CanAccessGangDoor(source, 'kts')
+--
+-- ox_doorlock setups vary, so the safest next step is to send your KTS doorlock config/door IDs.
+-- Once you provide those IDs, add them to:
+--
+-- Config.Gangs.kts.doorlocks.ids = { 12, 13 }
+--
+-- Then we can wire a door permission adapter for your exact ox_doorlock version/config style.

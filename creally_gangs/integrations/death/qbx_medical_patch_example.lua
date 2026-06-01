@@ -1,0 +1,12 @@
+-- qbx_medical / ambulance patch example
+--
+-- Find the server-side event/function where the script knows BOTH:
+-- killer server id and victim server id.
+--
+-- Then add:
+--
+-- if GetResourceState('creally_gangs') == 'started' then
+--     TriggerEvent('creally_gangs:server:registerKillDeath', killerSrc, victimSrc, nil, 'qbx_medical')
+-- end
+--
+-- Keep this server-side. Do not trust client-sent killer/victim values for rewards.

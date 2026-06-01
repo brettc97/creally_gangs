@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gang Creator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main id="app" class="hidden">
+        <section class="panel">
+            <header>
+                <div>
+                    <p class="eyebrow">Creally Gangs</p>
+                    <h1>Gang Creator</h1>
+                </div>
+                <button id="closeBtn" class="ghost">×</button>
+            </header>
+
+            <form id="gangForm">
+                <div class="grid two">
+                    <label>
+                        Gang ID
+                        <input name="name" placeholder="ballas" required />
+                        <small>letters, numbers, underscores only</small>
+                    </label>
+
+                    <label>
+                        Display Label
+                        <input name="label" placeholder="Ballas" required />
+                    </label>
+
+                    <label>
+                        Theme Color
+                        <input name="color" type="color" value="#151515" />
+                    </label>
+
+                    <label>
+                        Map Blip Color
+                        <input name="blockColor" type="number" min="1" max="85" value="40" />
+                    </label>
+                </div>
+
+                <h2>Locations</h2>
+                <p class="hint">Use the buttons while standing where you want each point.</p>
+
+                <div class="grid two">
+                    <label>
+                        Boss Menu Coords
+                        <div class="coordRow">
+                            <input name="bossCoords" placeholder="x, y, z" required />
+                            <button type="button" data-coord="bossCoords">Use Me</button>
+                        </div>
+                    </label>
+
+                    <label>
+                        Stash Coords
+                        <div class="coordRow">
+                            <input name="stashCoords" placeholder="x, y, z" required />
+                            <button type="button" data-coord="stashCoords">Use Me</button>
+                        </div>
+                    </label>
+
+                    <label>
+                        Block Center
+                        <div class="coordRow">
+                            <input name="blockCoords" placeholder="x, y, z" required />
+                            <button type="button" data-coord="blockCoords">Use Me</button>
+                        </div>
+                    </label>
+
+                    <label>
+                        Protection Money Coords
+                        <div class="coordRow">
+                            <input name="protectionCoords" placeholder="x, y, z" required />
+                            <button type="button" data-coord="protectionCoords">Use Me</button>
+                        </div>
+                    </label>
+
+                    <label>
+                        Traphouse Center
+                        <div class="coordRow">
+                            <input name="traphouseCoords" placeholder="x, y, z" required />
+                            <button type="button" data-coord="traphouseCoords">Use Me</button>
+                        </div>
+                    </label>
+                </div>
+
+                <h2>Block / Stash Settings</h2>
+                <div class="grid three">
+                    <label>
+                        Block Radius
+                        <input name="blockRadius" type="number" value="75" min="5" max="500" />
+                    </label>
+
+                    <label>
+                        Map Width
+                        <input name="blockMapWidth" type="number" value="100" min="5" max="750" />
+                    </label>
+
+                    <label>
+                        Map Height
+                        <input name="blockMapHeight" type="number" value="100" min="5" max="750" />
+                    </label>
+
+                    <label>
+                        Stash Slots
+                        <input name="stashSlots" type="number" value="100" min="10" max="500" />
+                    </label>
+
+                    <label>
+                        Stash Weight
+                        <input name="stashWeight" type="number" value="500000" min="10000" max="5000000" />
+                    </label>
+
+                    <label>
+                        Stash Min Grade
+                        <input name="stashMinGrade" type="number" value="1" min="0" max="10" />
+                    </label>
+                </div>
+
+                <h2>Options</h2>
+                <div class="checks">
+                    <label class="check">
+                        <input name="createProtection" type="checkbox" checked />
+                        Create Protection Money spot
+                    </label>
+
+                    <label class="check">
+                        <input name="createTraphouse" type="checkbox" checked />
+                        Create Traphouse entry
+                    </label>
+                </div>
+
+                <footer>
+                    <button type="button" id="fillAllBtn" class="ghost">Fill all coords with my location</button>
+                    <button type="submit" class="primary">Create Gang</button>
+                </footer>
+            </form>
+
+            <div id="status"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
